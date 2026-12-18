@@ -1,0 +1,60 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://id.example.org/01/09521000000018/21/SN-2026-000421",
+      "itemDescription": "Industrial LFP Rack Module 5.12 kWh (Example — GS1 demo prefix 952)",
+      "https://gs1.org/voc/defaultLink": [
+        {
+          "href": "https://id.example.org/dpp/battery/09521000000018/SN-2026-000421",
+          "title": "Digital Product Passport (Default Web View)",
+          "type": "text/html",
+          "hreflang": ["en", "tr", "de"],
+          "context": ["en", "tr", "de"]
+        }
+      ],
+      "https://gs1.org/voc/dpp": [
+        {
+          "href": "https://id.example.org/api/dpp/09521000000018/SN-2026-000421.jsonld",
+          "title": "Machine-Readable EU Digital Product Passport (JSON-LD 1.1)",
+          "type": "application/ld+json",
+          "hreflang": ["en"]
+        },
+        {
+          "href": "https://id.example.org/dpp/battery/09521000000018/SN-2026-000421",
+          "title": "Human-Readable EU Digital Product Passport",
+          "type": "text/html",
+          "hreflang": ["en"]
+        }
+      ],
+      "https://gs1.org/voc/sustainabilityInfo": [
+        {
+          "href": "https://example.org/docs/ex-lfp-5120-carbon-footprint.pdf",
+          "title": "Carbon Footprint Study",
+          "type": "application/pdf",
+          "hreflang": ["en"]
+        }
+      ],
+      "https://gs1.org/voc/certificationInfo": [
+        {
+          "href": "https://example.org/docs/ex-lfp-5120-doc.pdf",
+          "title": "EU Declaration of Conformity",
+          "type": "application/pdf",
+          "hreflang": ["en"]
+        }
+      ],
+      "https://gs1.org/voc/recallStatus": [
+        {
+          "href": "https://id.example.org/api/recall/09521000000018/SN-2026-000421",
+          "title": "Live Recall & Safety Status",
+          "type": "application/json"
+        }
+      ]
+    }
+  ],
+  "describedby": [
+    {
+      "href": "https://izsor.org/.well-known/gs1resolver",
+      "title": "Example live GS1 Digital Link 1.2 resolver descriptor (İzSor)"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "dpp": "https://example.org/vocab/dpp#",
+      "gs1": "https://gs1.org/voc/",
+      "qudt": "http://qudt.org/schema/qudt/"
+    }
+  ],
+  "@id": "https://id.example.org/dpp/battery/09521000000018/SN-2026-000421",
+  "@type": ["DigitalProductPassport", "dpp:BatteryPassport"],
+  "dppSchemaVersion": "1.0.0-illustrative",
+  "regulationBasis": [
+    "Regulation (EU) 2023/1542 (Battery Regulation, Art. 77)",
+    "Regulation (EU) 2024/1781 (ESPR)",
+    "Implementing Regulation (EU) 2026/1778"
+  ],
+  "granularity": "item",
+  "status": "active",
+  "uniqueProductIdentifier": {
+    "scheme": "ISO/IEC 15459 / GS1 Digital Link 1.2",
+    "uri": "https://id.example.org/01/09521000000018/21/SN-2026-000421",
+    "gtin14": "09521000000018",
+    "serialNumber": "SN-2026-000421"
+  },
+  "economicOperator": {
+    "legalName": "Example Energy Storage GmbH (Fictional)",
+    "role": "manufacturer",
+    "countryCode": "TR",
+    "uniqueOperatorIdentifier": "urn:example:uoi:TR-00000001",
+    "website": "https://example.org"
+  },
+  "issuedAt": "2026-12-18T00:00:00Z",
+  "validUntil": "2041-12-18",
+  "backupCopy": {
+    "standard": "CEN/CLC EN 18221:2026",
+    "providerType": "Independent EU DPP Service Provider (ESPR Art. 2(32) & Art. 10(4))",
+    "integrityAlgorithm": "SHA-256 (CEN/CLC EN 18246:2026)"
+  },
+  "accessControl": {
+    "standard": "CEN/CLC EN 18239:2026",
+    "publicFields": [
+      "product",
+      "batterySpecifications.category",
+      "batterySpecifications.chemistry",
+      "batterySpecifications.ratedCapacityKwh",
+      "carbonFootprint",
+      "recycledContent",
+      "compliance",
+      "endOfLife"
+    ],
+    "restrictedRoles": [
+      "market_surveillance_authority",
+      "notified_body",
+      "authorized_repairer",
+      "recycler",
+      "repurposer"
+    ]
+  },
+  "product": {
+    "name": "Industrial LFP Rack Module 5.12 kWh (Example)",
+    "category": "industrial_battery_gt_2kwh",
+    "model": "EX-LFP-5120",
+    "commodityCode": "85076000",
+    "manufacturingDate": "2026-11-20",
+    "manufacturingPlace": {
+      "city": "Izmir",
+      "countryCode": "TR"
+    },
+    "massKg": 46.5
+  },
+  "batterySpecifications": {
+    "category": "Industrial battery with capacity greater than 2 kWh",
+    "chemistry": "Lithium Iron Phosphate (LiFePO4 / LFP)",
+    "nominalVoltageV": 51.2,
+    "ratedCapacityAh": 100,
+    "ratedCapacityKwh": 5.12,
+    "expectedLifetimeCycles": 6000,
+    "operatingTemperatureRangeC": {
+      "min": -10,
+      "max": 55
+    }
+  },
+  "carbonFootprint": {
+    "totalKgCo2ePerKwh": 74.2,
+    "performanceClass": "B",
+    "lifecycleBreakdownPercent": {
+      "rawMaterialAcquisitionAndPreprocessing": 61.5,
+      "mainProductProduction": 24.0,
+      "distribution": 6.5,
+      "endOfLifeAndRecycling": 8.0
+    },
+    "publicStudyUrl": "https://example.org/docs/ex-lfp-5120-carbon-footprint.pdf"
+  },
+  "recycledContent": {
+    "cobaltPercent": 0.0,
+    "lithiumPercent": 6.5,
+    "nickelPercent": 0.0,
+    "leadPercent": 0.0
+  },
+  "compliance": {
+    "ceMarked": true,
+    "euDeclarationOfConformityUrl": "https://example.org/docs/ex-lfp-5120-doc.pdf",
+    "separateCollectionSymbol": "WEEE / crossed-out wheeled bin"
+  },
+  "endOfLife": {
+    "safetyInstructionsUrl": "https://example.org/docs/ex-lfp-5120-safety.pdf",
+    "dismantlingManualAccess": "restricted:authorized_repairer,recycler",
+    "stateOfHealthAccess": "restricted:notified_body,repurposer,market_surveillance_authority"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Example template by İzSor (İşleyiş Yazılım A.Ş.)",
+    "url": "https://izsor.org/dpp-servis-saglayici?lang=en"
+  }
+}

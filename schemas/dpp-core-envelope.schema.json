@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/izsorlab/eu-dpp-jsonld-examples/raw/main/schemas/dpp-core-envelope.schema.json",
+  "title": "Illustrative EU DPP Core Envelope",
+  "description": "Shared structural envelope for the illustrative JSON-LD 1.1 EU Digital Product Passport examples published by İzSor (https://izsor.org). Not an official EU delegated-act schema.",
+  "type": "object",
+  "required": [
+    "@context",
+    "@id",
+    "@type",
+    "dppSchemaVersion",
+    "granularity",
+    "status",
+    "uniqueProductIdentifier",
+    "economicOperator",
+    "issuedAt",
+    "validUntil",
+    "accessControl",
+    "product"
+  ],
+  "properties": {
+    "@context": {
+      "oneOf": [
+        { "type": "string", "format": "uri" },
+        { "type": "array", "minItems": 1 },
+        { "type": "object" }
+      ]
+    },
+    "@id": {
+      "type": "string",
+      "pattern": "^https?://"
+    },
+    "@type": {
+      "oneOf": [
+        { "type": "string", "minLength": 1 },
+        { "type": "array", "items": { "type": "string" }, "minItems": 1 }
+      ]
+    },
+    "dppSchemaVersion": {
+      "type": "string",
+      "minLength": 1
+    },
+    "regulationBasis": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "granularity": {
+      "type": "string",
+      "enum": ["model", "batch", "item"]
+    },
+    "status": {
+      "type": "string",
+      "enum": ["active", "archived", "recalled", "end_of_life"]
+    },
+    "uniqueProductIdentifier": {
+      "type": "object",
+      "required": ["scheme", "uri", "gtin14"],
+      "properties": {
+        "scheme": { "type": "string" },
+        "uri": { "type": "string", "pattern": "^https?://" },
+        "gtin14": { "type": "string", "pattern": "^[0-9]{14}$" },
+        "batchLot": { "type": "string" },
+        "serialNumber": { "type": "string" }
+      }
+    },
+    "economicOperator": {
+      "type": "object",
+      "required": ["legalName", "role", "countryCode"],
+      "properties": {
+        "legalName": { "type": "string", "minLength": 1 },
+        "role": {
+          "type": "string",
+          "enum": ["manufacturer", "importer", "authorised_representative", "distributor"]
+        },
+        "countryCode": { "type": "string", "pattern": "^[A-Z]{2}$" },
+        "uniqueOperatorIdentifier": { "type": "string" },
+        "website": { "type": "string", "pattern": "^https?://" }
+      }
+    },
+    "issuedAt": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T"
+    },
+    "validUntil": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}"
+    },
+    "backupCopy": {
+      "type": "object",
+      "properties": {
+        "standard": { "type": "string" },
+        "providerType": { "type": "string" },
+        "integrityAlgorithm": { "type": "string" }
+      }
+    },
+    "accessControl": {
+      "type": "object",
+      "required": ["standard", "publicFields", "restrictedRoles"],
+      "properties": {
+        "standard": { "type": "string" },
+        "publicFields": { "type": "array", "items": { "type": "string" } },
+        "restrictedRoles": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "product": {
+      "type": "object",
+      "required": ["name", "category"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "category": { "type": "string", "minLength": 1 },
+        "model": { "type": "string" },
+        "commodityCode": { "type": "string" }
+      }
+    }
+  }
+}

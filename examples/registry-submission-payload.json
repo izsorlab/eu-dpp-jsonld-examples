@@ -1,0 +1,17 @@
+{
+  "$comment": "Conceptual, non-normative metadata payload illustrating the identifiers registered in a central EU DPP Registry under Implementing Regulation (EU) 2026/1778 (ESPR Art. 13). Full product passport payloads remain decentralized at the operator or DPP service provider — NOT uploaded to the central registry. Reference: https://izsor.org/dpp-servis-saglayici?lang=en",
+  "schemaNote": "illustrative-only-2026-1778",
+  "uniqueProductIdentifier": "https://id.example.org/01/09521000000018/21/SN-2026-000421",
+  "uniqueRegistrationIdentifier": "urn:eu:dpp-registry:EXAMPLE-2026-000001",
+  "economicOperatorIdentifier": "urn:example:uoi:TR-00000001",
+  "facilityIdentifier": "urn:example:ufi:TR-IZM-0001",
+  "primaryDppServiceProviderIdentifier": "urn:example:dppsp:PRIMARY-001",
+  "backupCopyProviderIdentifier": "urn:example:dppsp:BACKUP-002",
+  "granularity": "item",
+  "commodityCode": "85076000",
+  "commodityCodeScheme": "TARIC / CN 2026",
+  "productGroup": "industrial_battery_gt_2kwh",
+  "status": "active",
+  "registeredAt": "2026-12-18T00:00:00Z",
+  "customsInterface": "EU CSW-CERTEX"
+}

@@ -1,0 +1,108 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "dpp": "https://example.org/vocab/dpp#",
+      "gs1": "https://gs1.org/voc/"
+    }
+  ],
+  "@id": "https://id.example.org/dpp/textile/09521000000025/LOT-2026-11A/IT-008812",
+  "@type": ["DigitalProductPassport", "dpp:TextilePassport"],
+  "dppSchemaVersion": "1.0.0-illustrative",
+  "regulationBasis": [
+    "Regulation (EU) 2024/1781 (ESPR)",
+    "Regulation (EU) No 1007/2011 (Textile Fibre Names)",
+    "Directive (EU) 2024/825 (EmpCo — Substantiated Green Claims)"
+  ],
+  "granularity": "item",
+  "status": "active",
+  "uniqueProductIdentifier": {
+    "scheme": "ISO/IEC 15459 / GS1 Digital Link 1.2",
+    "uri": "https://id.example.org/01/09521000000025/10/LOT-2026-11A/21/IT-008812",
+    "gtin14": "09521000000025",
+    "batchLot": "LOT-2026-11A",
+    "serialNumber": "IT-008812"
+  },
+  "economicOperator": {
+    "legalName": "Example Aegean Apparel A.Ş. (Fictional)",
+    "role": "manufacturer",
+    "countryCode": "TR",
+    "uniqueOperatorIdentifier": "urn:example:uoi:TR-00000002",
+    "website": "https://example.org"
+  },
+  "issuedAt": "2026-12-18T00:00:00Z",
+  "validUntil": "2036-12-18",
+  "backupCopy": {
+    "standard": "CEN/CLC EN 18221:2026",
+    "providerType": "Independent EU DPP Service Provider (ESPR Art. 2(32) & Art. 10(4))",
+    "integrityAlgorithm": "SHA-256 (CEN/CLC EN 18246:2026)"
+  },
+  "accessControl": {
+    "standard": "CEN/CLC EN 18239:2026",
+    "publicFields": [
+      "product",
+      "materialComposition",
+      "careAndRepair",
+      "environmentalFootprint",
+      "traceabilitySummary",
+      "endOfLife"
+    ],
+    "restrictedRoles": [
+      "market_surveillance_authority",
+      "customs_authority",
+      "recycler"
+    ]
+  },
+  "product": {
+    "name": "Woven Overshirt — Organic Cotton / Recycled Cotton (Example)",
+    "category": "apparel_outerwear",
+    "model": "EX-OS-240-NVY",
+    "commodityCode": "62052000",
+    "size": "L",
+    "color": "Navy",
+    "grammageGsm": 240
+  },
+  "materialComposition": [
+    {
+      "fiber": "Cotton (organic, virgin)",
+      "percentage": 80,
+      "recycled": false
+    },
+    {
+      "fiber": "Cotton (mechanically recycled, post-industrial)",
+      "percentage": 20,
+      "recycled": true
+    }
+  ],
+  "substancesOfConcern": {
+    "svhcAbove01Percent": false,
+    "pfasAdded": false,
+    "declarationStandard": "REACH (EC) No 1907/2006"
+  },
+  "careAndRepair": {
+    "washTemperatureMaxC": 30,
+    "tumbleDry": false,
+    "spareButtonIncluded": true,
+    "repairGuideUrl": "https://example.org/care/ex-os-240-nvy"
+  },
+  "environmentalFootprint": {
+    "productCarbonFootprintKgCo2e": 7.8,
+    "methodology": "Illustrative PEFCR-aligned lifecycle assessment",
+    "waterUseLiters": 1450
+  },
+  "traceabilitySummary": [
+    { "stage": "spinning", "countryCode": "TR" },
+    { "stage": "weaving", "countryCode": "TR" },
+    { "stage": "dyeing_and_finishing", "countryCode": "TR" },
+    { "stage": "cut_make_trim", "countryCode": "TR" }
+  ],
+  "endOfLife": {
+    "monoMaterial": true,
+    "sortingInstruction": "Remove metal/corozo buttons prior to mechanical fiber recycling. Deposit in dedicated textile collection."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Example template by İzSor (İşleyiş Yazılım A.Ş.)",
+    "url": "https://izsor.org/haberler/tekstil-sektorunde-dpp-ve-dpp-servis-saglayicisi-rehberi"
+  }
+}

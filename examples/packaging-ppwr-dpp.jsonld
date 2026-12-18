@@ -1,0 +1,92 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "dpp": "https://example.org/vocab/dpp#",
+      "ppwr": "https://example.org/vocab/ppwr#"
+    }
+  ],
+  "@id": "https://id.example.org/dpp/packaging/09521000000032/BATCH-2026-09",
+  "@type": ["DigitalProductPassport", "ppwr:PackagingComplianceRecord"],
+  "dppSchemaVersion": "1.0.0-illustrative",
+  "regulationBasis": [
+    "Regulation (EU) 2025/40 (PPWR — Packaging and Packaging Waste Regulation)",
+    "Regulation (EU) 2024/1781 (ESPR)"
+  ],
+  "granularity": "batch",
+  "status": "active",
+  "uniqueProductIdentifier": {
+    "scheme": "ISO/IEC 15459 / GS1 Digital Link 1.2",
+    "uri": "https://id.example.org/01/09521000000032/10/BATCH-2026-09",
+    "gtin14": "09521000000032",
+    "batchLot": "BATCH-2026-09"
+  },
+  "economicOperator": {
+    "legalName": "Example Packaging Solutions A.Ş. (Fictional)",
+    "role": "manufacturer",
+    "countryCode": "TR",
+    "uniqueOperatorIdentifier": "urn:example:uoi:TR-00000003",
+    "website": "https://example.org"
+  },
+  "issuedAt": "2026-12-18T00:00:00Z",
+  "validUntil": "2036-12-18",
+  "backupCopy": {
+    "standard": "CEN/CLC EN 18221:2026",
+    "providerType": "Independent EU DPP Service Provider (ESPR Art. 2(32) & Art. 10(4))",
+    "integrityAlgorithm": "SHA-256 (CEN/CLC EN 18246:2026)"
+  },
+  "accessControl": {
+    "standard": "CEN/CLC EN 18239:2026",
+    "publicFields": [
+      "product",
+      "packagingComponents",
+      "recyclability",
+      "sortingInstructions"
+    ],
+    "restrictedRoles": [
+      "market_surveillance_authority",
+      "epr_producer_responsibility_organization"
+    ]
+  },
+  "product": {
+    "name": "500 mL Tinplate Olive Oil Can with HDPE Pour Spout (Example)",
+    "category": "sales_packaging_metal_composite",
+    "model": "EX-TIN-500-HDPE",
+    "commodityCode": "73102990",
+    "emptyWeightGrams": 118
+  },
+  "packagingComponents": [
+    {
+      "component": "can_body",
+      "materialCode": "FE 40",
+      "material": "Tinplate steel",
+      "weightGrams": 109,
+      "postConsumerRecycledPercent": 58,
+      "foodContactCompliant": true
+    },
+    {
+      "component": "pour_spout_cap",
+      "materialCode": "HDPE 2",
+      "material": "High-density polyethylene",
+      "weightGrams": 9,
+      "postConsumerRecycledPercent": 0,
+      "foodContactCompliant": true
+    }
+  ],
+  "recyclability": {
+    "illustrativePerformanceGrade": "A",
+    "reusable": false,
+    "pfasFoodContactCompliant": true,
+    "heavyMetalsBelow100Ppm": true
+  },
+  "sortingInstructions": {
+    "en": "Empty completely. Place the steel tin and separated HDPE cap into local metal and plastic recycling streams.",
+    "tr": "Tamamen boşaltın. Metal tenekeyi ve ayrılan HDPE kapağı yerel metal ve plastik geri dönüşüm kutularına atın.",
+    "de": "Vollständig entleeren. Weißblechdose und getrennten HDPE-Verschluss der jeweiligen Wertstoffsammlung zuführen."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Example template by İzSor (İşleyiş Yazılım A.Ş.)",
+    "url": "https://izsor.org/dpp-servis-saglayici?lang=en"
+  }
+}

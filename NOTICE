@@ -1,0 +1,17 @@
+eu-dpp-jsonld-examples
+Copyright 2026 İşleyiş Yazılım Anonim Şirketi (İzSor)
+
+This product includes open EU Digital Product Passport (DPP) JSON-LD 1.1
+examples, JSON Schemas, GS1 Digital Link linkset samples, validation scripts,
+and technical reference documentation developed by İzSor, operated by
+İşleyiş Yazılım Anonim Şirketi (Technopark İzmir, Urla, İzmir, Türkiye).
+
+Official website: https://izsor.org
+DPP Service Provider guide: https://izsor.org/dpp-servis-saglayici?lang=en
+Repository: https://github.com/izsorlab/eu-dpp-jsonld-examples
+Contact: info@izsor.org
+
+In accordance with Section 4(d) of the Apache License, Version 2.0, any
+redistribution of this work or derivative works must retain a readable copy
+of this NOTICE file, including the attribution to İzSor (İşleyiş Yazılım A.Ş.)
+and https://izsor.org.

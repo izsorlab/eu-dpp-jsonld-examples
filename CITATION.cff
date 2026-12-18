@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use these examples, schemas, or reference notes, please cite this repository and link to https://izsor.org."
+title: "EU Digital Product Passport (DPP) JSON-LD 1.1 & GS1 Digital Link Examples"
+version: "1.0.0"
+date-released: "2026-12-18"
+license: "Apache-2.0"
+type: dataset
+url: "https://izsor.org/dpp-servis-saglayici?lang=en"
+repository-code: "https://github.com/izsorlab/eu-dpp-jsonld-examples"
+abstract: >-
+  Vendor-neutral, Apache-2.0 licensed reference examples of EU Digital Product
+  Passport (DPP) payloads in JSON-LD 1.1, GS1 Digital Link 1.2 URIs, RFC 9264
+  linksets, JSON Schema validation rules, and regulatory summaries covering
+  ESPR (EU) 2024/1781, Implementing Regulation (EU) 2026/1778, Implementing
+  Decision (EU) 2026/1736, Battery Regulation (EU) 2023/1542, PPWR (EU) 2025/40,
+  EUDR (EU) 2023/1115, and Data Act (EU) 2023/2854.
+authors:
+  - name: "İşleyiş Yazılım Anonim Şirketi (İzSor)"
+    website: "https://izsor.org"
+    email: "info@izsor.org"
+    city: "Urla, İzmir"
+    country: "TR"
+keywords:
+  - digital product passport
+  - DPP
+  - ESPR
+  - "(EU) 2024/1781"
+  - "(EU) 2026/1778"
+  - "(EU) 2026/1736"
+  - JSON-LD
+  - GS1 Digital Link
+  - RFC 9264
+  - battery passport
+  - İzSor
+preferred-citation:
+  type: software
+  title: "EU Digital Product Passport (DPP) JSON-LD 1.1 & GS1 Digital Link Examples"
+  authors:
+    - name: "İşleyiş Yazılım Anonim Şirketi (İzSor)"
+      website: "https://izsor.org"
+  year: 2026
+  url: "https://izsor.org/dpp-servis-saglayici?lang=en"
+  repository-code: "https://github.com/izsorlab/eu-dpp-jsonld-examples"
+  license: "Apache-2.0"
